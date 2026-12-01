@@ -62,18 +62,6 @@ Both versions provide the following features:
 
 No external libraries are required.
 
-## Project Structure
-
-student-management-system/
-|
-|--- README.md
-|--- .gitignore
-|
-|--- basic_version/
-|   |--- main.py
-|
-|--- pythonic_version/
-    |--- main.py
 
 ## How to Run
 
