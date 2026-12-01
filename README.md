@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-This project is a small Python application developed as part of my learning journey in Data Analysis.
+This project is a small Python application developed as part of my learning journey in **Data Analysis**.
 
-The main purpose of this project is to revise and strengthen fundamental Python programming skills before moving on to data analysis libraries such as NumPy and Pandas.
+The main purpose of this project is to revise and strengthen fundamental Python programming skills before moving on to data analysis libraries such as **NumPy and Pandas**.
 
 It focuses on applying basic programming concepts to a practical scenario: managing student records and calculating academic statistics.
 
@@ -65,15 +65,15 @@ No external libraries are required.
 ## Project Structure
 
 student-management-system/
-│
-├── README.md
-├── .gitignore
-│
-├── basic_version/
-│   └── main.py
-│
-└── pythonic_version/
-    └── main.py
+|
+|--- README.md
+|--- .gitignore
+|
+|--- basic_version/
+|   |--- main.py
+|
+|--- pythonic_version/
+    |--- main.py
 
 ## How to Run
 
